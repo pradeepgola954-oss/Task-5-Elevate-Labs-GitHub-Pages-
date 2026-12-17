@@ -1,3 +1,9 @@
+<img width="1911" height="1078" alt="Screenshot 2026-12-17 200852" src="https://github.com/user-attachments/assets/83ffee96-1a2c-4d92-aef3-a3a0a68df97c" />
+
+<img width="1917" height="1020" alt="Screenshot 2026-12-17 200759" src="https://github.com/user-attachments/assets/faa73317-c83e-40c8-a0e9-9c0cc7467e9a" />
+
+<img width="1917" height="1020" alt="Screenshot 2026-12-17 200819" src="https://github.com/user-attachments/assets/fbf37d23-dedc-40bb-8325-39bccd509686" />
+
 # Task 6: Host a Static Website with GitHub Pages
 
 ## Elevate Labs – DevOps Internship
